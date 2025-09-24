@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Peta Rawan Bencana - Desa Bangunemo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      padding: 15px 30px;
+      background: #006699;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    header img {
+      height: 60px;
+      margin-right: 15px;
+    }
+    header h1 {
+      font-size: 22px;
+      margin: 0;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .info {
+      margin-bottom: 30px;
+    }
+    .info h2 {
+      font-size: 20px;
+      color: #006699;
+      margin-bottom: 10px;
+    }
+    .info p {
+      line-height: 1.7;
+      font-size: 15px;
+      text-align: justify;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .video {
+      text-align: center;
+    }
+    .video video {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo Desa"> <!-- Ganti logo di sini -->
+    <h1>Peta Rawan Bencana Desa Bangunemo<br>Kecamatan Bulagi Utara</h1>
+  </header>
+
+  <div class="container">
+    <div class="info">
+      <h2>Informasi Umum</h2>
+      <p>
+        Desa Bangunemo, Kecamatan Bulagi Utara, merupakan salah satu wilayah yang memiliki potensi
+        rawan bencana alam. Beberapa ancaman bencana yang sering terjadi meliputi banjir, tanah longsor,
+        dan gelombang pasang. Dengan adanya peta rawan bencana ini, masyarakat diharapkan lebih siap
+        dalam menghadapi risiko serta dapat meningkatkan kesadaran mitigasi bencana.
+      </p>
+    </div>
+
+    <div class="gallery">
+      <img src="gambar1.jpg" alt="Peta Bencana 1">
+      <img src="gambar2.jpg" alt="Peta Bencana 2">
+      <img src="gambar3.jpg" alt="Peta Bencana 3">
+      <img src="gambar4.jpg" alt="Peta Bencana 4">
+      <img src="gambar5.jpg" alt="Peta Bencana 5">
+    </div>
+
+    <div class="video">
+      <h2>Video Dokumentasi</h2>
+      <video controls>
+        <source src="video.mp4" type="video/mp4"> <!-- Ganti video di sini -->
+        Browser Anda tidak mendukung video.
+      </video>
+    </div>
+  </div>
+</body>
+</html>
